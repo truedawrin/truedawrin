@@ -177,6 +177,7 @@ My goal is to develop the ability to understand **systems, networks, application
 [![GitHub](https://img.shields.io/badge/GitHub-truedawrin-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/truedawrin)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dawrin%20Balram%20Paul-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/dawrin-balram-paul-1734b7428)
 [![Discord](https://img.shields.io/badge/Discord-truedawrin-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)](https://discord.com/users/truedawrin)
+[![Email](https://img.shields.io/badge/Email-dawrin.p.tech@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dawrin.p.tech@gmail.com)
 
 </div>
 
