@@ -73,16 +73,6 @@ An interactive Bash utility for quickly creating multiple files and directories 
 
 ---
 
-### 🌐 IP Sweep
-
-[![IP Sweep](https://img.shields.io/badge/IP--Sweep-Network%20Reconnaissance-1E88E5?style=for-the-badge\&logo=gnu-bash\&logoColor=white)](https://github.com/truedawrin/Cybersecurity.portfolio/blob/main/projects/bash-projects/ip-sweep.md)
-
-A lightweight Bash-based tool for discovering active hosts on an authorized network.
-
-**Focus:** Networking • Bash • Reconnaissance • Automation
-
----
-
 ## 🧪 Hands-On Learning
 
 ### TryHackMe
